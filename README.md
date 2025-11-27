@@ -39,5 +39,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 <img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/e7c26fc7-5d15-470b-ace4-a4ce440176fd" />
 
 
-![Uploading image.png…]()
+<img width="1920" height="6452" alt="image" src="https://github.com/user-attachments/assets/f23d6d2e-4220-4a6e-95c8-310709384365" />
+
+<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/6aeb8a6b-7eed-4250-acd2-86a0e9d3c37d" />
+
 
